@@ -4,7 +4,7 @@ import pandas as pd
 st.title("Ferry Demand Forecast System 🚢")
 
 # Load data
-df = pd.read_csv("data.csv")
+df = pd.read_csv("DATA.csv")
 
 st.subheader("Raw Data")
 st.write(df.head())

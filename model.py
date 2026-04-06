@@ -5,7 +5,7 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error
 
 # Load data
-df = pd.read_csv("data.csv")
+df = pd.read_csv("DATA.csv")
 
 # Convert time
 df['Timestamp'] = pd.to_datetime(df['Timestamp'])
@@ -79,7 +79,7 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error
 
 # Load data
-df = pd.read_csv("data.csv")
+df = pd.read_csv("DATA.csv")
 
 df['Timestamp'] = pd.to_datetime(df['Timestamp'])
 df = df.sort_values('Timestamp')
